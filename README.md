@@ -1,0 +1,9 @@
+# Jeopardy — ¿Cuánto nos conocemos?
+Proyecto independiente React + TypeScript + Vite + Supabase. No requiere Lovable.
+1. Crear proyecto Supabase independiente. Ejecutar supabase.sql en SQL Editor.
+2. Crear usuario en Authentication > Users y autorizarlo con la última instrucción SQL (descomentar y cambiar correo).
+3. Copiar .env.example a .env.local y completar URL y clave pública anon. Nunca usar service_role en frontend.
+4. npm install; npm run dev; npm run build. Subir archivos a un repositorio GitHub nuevo y conectar Vercel (Vite, salida dist). Configurar las mismas variables en Vercel.
+5. Abrir ?mode=admin, configurar seis nombres, códigos personales (mínimo 4 caracteres, preferiblemente aleatorios y largos), fotos opcionales por URL y 30 preguntas. Importación por categoría: 100 | Pregunta | Opción A | Opción B | Opción C | Opción D | B. Guardar.
+6. Abrir ?mode=moderator en laptop, ?mode=tv en pantalla extendida y ?mode=player en cada teléfono. Compartir código individual. Iniciar cuando estén las seis.
+Reglas: un intento por persona por pregunta, dos fallos máximos, penalización completa, nadie sabe = puntos a la dueña, turno para quien gana puntos. Pulsación adjudicada por bloqueo de fila en servidor; el orden es de llegada al servidor, no tiempo físico exacto. Actualización por polling de 650 ms, no WebSocket. Empate final se muestra sin desempate automático. Sin Final Jeopardy. Fotos por URL, no subida directa. TV pública por URL; no publicar datos sensibles. Una partida inicial (gala). Deshacer de un paso. No se ha ejecutado contra Supabase ni probado en seis teléfonos o TV real; validar antes del evento. Prueba: iniciar, bloquear categoría propia, pulsaciones simultáneas, acierto, dos errores, nadie sabe, puntuación negativa, recarga, fin de partida. Usar textos breves para TV (pregunta hasta ~120 caracteres, opciones hasta ~45).
