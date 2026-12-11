@@ -5,3 +5,23 @@ button:not(:disabled),.button{transition:transform .12s,filter .12s,box-shadow .
 
 /* V4.4: interaction feedback */
 header{justify-content:center;text-align:center}button:not(:disabled),a.button{cursor:pointer}button.clicked,a.clicked{animation:click-feedback .35s ease-out}@keyframes click-feedback{0%{filter:brightness(.65);transform:scale(.96)}50%{filter:brightness(1.25);transform:scale(.99)}100%{filter:brightness(1);transform:none}}.action-feedback{top:16px;right:16px;bottom:auto;left:auto;transform:none;max-width:min(90vw,420px);font-weight:bold}.action-feedback.success,.saved-button{background:#246840!important;color:white!important;border-color:#79c99a!important}.action-feedback.failed{background:#852b38;border-color:#ff9ba1}.action-feedback.loading:before{content:'';display:inline-block;width:14px;height:14px;border:2px solid #ffffff66;border-top-color:white;border-radius:50%;margin-right:10px;animation:spin .7s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.answer-edit{display:flex;align-items:center;gap:10px;border:1px solid transparent;border-radius:8px;padding:6px}.answer-edit input[type=radio]{width:20px;flex:none;accent-color:#74d39a}.answer-edit input:not([type=radio]){flex:1}.answer-edit.chosen-answer{background:#173c30;border-color:#74d39a}.answer-edit span{color:#a6e4ba;font-weight:bold;white-space:nowrap}@media(max-width:600px){.answer-edit{flex-wrap:wrap}.answer-edit span{margin-left:30px}}@media(prefers-reduced-motion:reduce){button.clicked,a.clicked{animation:none;outline:2px solid #f4d180}}
+
+/* V4.5: TV legibility, scoped to presentation only */
+.tv .stage{grid-template-rows:10% minmax(0,1fr) 15%;gap:1.5%;padding:1.8%}
+.tv .stage header strong{font-size:7cqh}
+.tv .stage .clue{justify-content:safe center;gap:2cqh;padding:0 2%;overflow:auto}
+.tv .categoryline{font-size:3.6cqh;letter-spacing:.055em;line-height:1.2}
+.tv .banner{font-size:3.6cqh;letter-spacing:.025em;padding:.8cqh;line-height:1.15}
+.tv .clue h1{font-size:6.2cqh;line-height:1.18;letter-spacing:.025em;text-wrap:balance}
+.tv .options{gap:2cqh}
+.tv .option{font-size:4.5cqh;line-height:1.2;letter-spacing:.025em;padding:1.7cqh 2cqh;display:flex;align-items:baseline;gap:.35em;min-height:8cqh}
+.tv .option b{flex:none}
+.tv .result{font-size:3.6cqh;letter-spacing:.025em}
+.tv .scores{display:flex;justify-content:center;gap:1cqh}
+.tv .pod{flex:1 1 0;max-width:28cqw;padding:.5cqh}
+.tv .stage .pod span{font-size:3cqh;letter-spacing:.025em;font-weight:700}
+.tv .stage .pod b{font-size:5.8cqh;line-height:1.1}
+.tv .stage .category{font-size:3.1cqh;letter-spacing:.025em}
+.tv .stage .tile{font-size:6cqh;letter-spacing:.025em}
+.tv .boardwrap h2{font-size:3.8cqh;letter-spacing:.025em}
+.tv .stage .center h2,.tv .joinlist div,.tv .ranking div{font-size:3.5cqh;letter-spacing:.025em}
