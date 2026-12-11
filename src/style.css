@@ -25,3 +25,15 @@ header{justify-content:center;text-align:center}button:not(:disabled),a.button{c
 .tv .stage .tile{font-size:6cqh;letter-spacing:.025em}
 .tv .boardwrap h2{font-size:3.8cqh;letter-spacing:.025em}
 .tv .stage .center h2,.tv .joinlist div,.tv .ranking div{font-size:3.5cqh;letter-spacing:.025em}
+
+/* V4.6: presentation and mobile */
+.tv .stage{grid-template-rows:16% minmax(0,1fr) 13%;padding:2%;gap:1.5%}
+.tv .stage header strong{font-size:11cqh;line-height:1;letter-spacing:.025em}
+.tv .stage .board{margin:0;width:100%;gap: .7cqh}
+.tv .boardwrap{gap:1.3cqh}.tv .boardwrap h2{font-size:4cqh}
+.tv .stage .category{font-size:3.5cqh;line-height:1.1}.tv .stage .tile{font-size:6.4cqh}
+.tv .stage.phase-reading,.tv .stage.phase-open,.tv .stage.phase-answer,.tv .stage.phase-wrong,.tv .stage.phase-correct,.tv .stage.phase-nobody{grid-template-rows:12% minmax(0,1fr) 13%}
+.tv .stage:not(.phase-board) header strong{font-size:8cqh}
+.tv .clue{gap:1.4cqh!important}.tv .option{display:block;overflow-wrap:anywhere}.tv .scores{min-width:0}.tv .pod{min-width:0}
+.phone header{width:100%}.phone header strong{font-size:clamp(2.8rem,11vw,4.5rem);line-height:1.1;letter-spacing:.015em}.phone h2{font-size:clamp(1.8rem,7vw,2.5rem)}.phone .mobilepoints{font-size:clamp(2rem,8vw,3rem)}.phone .player-instruction{font-size:clamp(1.5rem,6vw,2rem);font-weight:800;line-height:1.25;max-width:95%;margin:.35em 0}.phone .buzzer.responding:disabled{background:#246744;border-color:#83ce9d;box-shadow:0 8px #123c28;color:white}.phone .buzzer.waiting:disabled{background:#47516d}.phone{gap:clamp(8px,1.7svh,18px)}
+.final-results{display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:.4em;text-align:center;overflow:auto;min-height:0;width:100%}.final-results h1,.final-results h2{margin:0;color:#f6ce70}.final-results strong{color:#f6ce70;font-size:1.5rem}.final-results .ranking{width:min(90%,650px)}.tv .final-results h1{font-size:5cqh}.tv .final-results h2{font-size:4cqh}.tv .final-results strong{font-size:3.6cqh}.tv .final-results .ranking{width:80%;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6cqh}.tv .final-results .ranking div{font-size:2.8cqh;padding:.7cqh;gap:1cqh}.phone .final-results .ranking div{font-size:1rem}.danger-button{background:#842d3b;color:white;border-color:#f29aa5}.end-controls:empty{display:none}button:not(:disabled):active,a.button:active{filter:brightness(.65);transform:scale(.95)}
