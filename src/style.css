@@ -37,3 +37,12 @@ header{justify-content:center;text-align:center}button:not(:disabled),a.button{c
 .tv .clue{gap:1.4cqh!important}.tv .option{display:block;overflow-wrap:anywhere}.tv .scores{min-width:0}.tv .pod{min-width:0}
 .phone header{width:100%}.phone header strong{font-size:clamp(2.8rem,11vw,4.5rem);line-height:1.1;letter-spacing:.015em}.phone h2{font-size:clamp(1.8rem,7vw,2.5rem)}.phone .mobilepoints{font-size:clamp(2rem,8vw,3rem)}.phone .player-instruction{font-size:clamp(1.5rem,6vw,2rem);font-weight:800;line-height:1.25;max-width:95%;margin:.35em 0}.phone .buzzer.responding:disabled{background:#246744;border-color:#83ce9d;box-shadow:0 8px #123c28;color:white}.phone .buzzer.waiting:disabled{background:#47516d}.phone{gap:clamp(8px,1.7svh,18px)}
 .final-results{display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:.4em;text-align:center;overflow:auto;min-height:0;width:100%}.final-results h1,.final-results h2{margin:0;color:#f6ce70}.final-results strong{color:#f6ce70;font-size:1.5rem}.final-results .ranking{width:min(90%,650px)}.tv .final-results h1{font-size:5cqh}.tv .final-results h2{font-size:4cqh}.tv .final-results strong{font-size:3.6cqh}.tv .final-results .ranking{width:80%;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6cqh}.tv .final-results .ranking div{font-size:2.8cqh;padding:.7cqh;gap:1cqh}.phone .final-results .ranking div{font-size:1rem}.danger-button{background:#842d3b;color:white;border-color:#f29aa5}.end-controls:empty{display:none}button:not(:disabled):active,a.button:active{filter:brightness(.65);transform:scale(.95)}
+
+/* V4.7: TV clue spacing; preserve other screens */
+.tv .stage:has(> .clue){grid-template-rows:12% minmax(0,1fr) 11%;gap:2%;padding:2% 3%}
+.tv .stage > .clue{justify-content:safe center;gap:3cqh!important;padding:1cqh 1%;min-width:0;overflow:auto}
+.tv .stage > .clue .banner{align-self:center;width:min(100%,65cqw);padding:1cqh 2cqh}
+.tv .stage > .clue h1{margin:1cqh 0;line-height:1.22}
+.tv .stage > .clue .options{grid-template-columns:repeat(2,minmax(0,1fr));gap:3cqh 2.5cqw}
+.tv .stage > .clue .option{padding:1.8cqh 2cqh;min-height:8cqh;display:flex;align-items:center;gap:.4em}
+.tv .stage > .clue .result{margin:0;line-height:1.15}
